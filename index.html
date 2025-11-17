@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stride & Co. — Shoes Collection</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Stride & Co.</a>
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">New</a>
+        <a href="#">Sale</a>
+      </nav>
+      <div class="actions">
+        <input id="search" class="search" placeholder="Search shoes, brands..." aria-label="Search" />
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart <span id="cartCount"
+            class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Step Into Comfort — Summer 2025 Collection</h1>
+          <p>Lightweight materials. Bold colours. Timeless silhouettes. Free shipping for orders over ₹3,000.</p>
+          <div class="hero-cta">
+            <button id="shopNow" class="btn primary">Shop New Arrivals</button>
+            <button id="viewLookbook" class="btn ghost">View Lookbook</button>
+          </div>
+        </div>
+        <div class="hero-art">
+          <!-- Artistic shoe group using SVG placeholders -->
+          <div class="shoe-group">
+            <svg viewBox="0 0 300 200" class="shoe-svg">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                  <stop offset="0" stop-color="#ffb86b" />
+                  <stop offset="1" stop-color="#ff6b8a" />
+                </linearGradient>
+              </defs>
+              <rect rx="18" width="300" height="200" fill="url(#g1)"></rect>
+              <g transform="translate(20,30)" fill="#fff" opacity="0.95">
+                <path d="M20 60c30-40 160-20 200 10v20c-40-10-140-30-200-10z"></path>
+                <circle cx="50" cy="90" r="6"></circle>
+                <circle cx="120" cy="95" r="6"></circle>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured filters -->
+    <section class="filters container">
+      <div class="filters-row">
+        <div class="filter-pill active">All</div>
+        <div class="filter-pill">Running</div>
+        <div class="filter-pill">Casual</div>
+        <div class="filter-pill">Formal</div>
+        <div class="filter-pill">Sneakers</div>
+        <div class="filter-pill">Boots</div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="container products-section" aria-label="Products">
+      <div class="section-head">
+        <h2>Popular picks</h2>
+        <p class="muted">Curated selection — updated weekly</p>
+      </div>
+
+      <div id="productGrid" class="product-grid">
+        <!-- Product cards inserted by JS -->
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container news-inner">
+        <div>
+          <h3>Join the Stride Club</h3>
+          <p>Get 10% off your first order and early access to drops.</p>
+        </div>
+        <form id="newsletterForm" class="news-form" onsubmit="return false;">
+          <input id="email" type="email" placeholder="Enter your email" required />
+          <button class="btn primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Stride & Co.</strong>
+        <p class="muted">Designed with ❤️. Small batch collections.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="social muted">© 2025 Stride & Co.</div>
+    </div>
+  </footer>
+
+  <!-- Product modal -->
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="closeModal" class="modal-close" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
